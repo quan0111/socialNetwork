@@ -1,0 +1,27 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "Ứng dụng mạng xã hội hiện đại",
+  "keywords": [
+    "Quan"
+  ],
+  "homepage": "https://github.com/quan0111/socialNetwork#readme",
+  "bugs": {
+    "url": "https://github.com/quan0111/socialNetwork/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/quan0111/socialNetwork.git"
+  },
+  "license": "ISC",
+  "author": "Quan",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "test": "test"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "mongoose": "^8.18.0"
+  }
+}
